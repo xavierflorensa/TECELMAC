@@ -1,0 +1,10 @@
+Name: Roles
+Id: g=168315c4ba704e70bb13e35de715eb03
+Type: RolesCategoryFolder
+Children:
+- Name: Tecnic
+  Id: g=adeac101656502a0b541e4a70576d09c
+  Type: ns=1;RoleType
+- Name: Admin
+  Id: g=0e7bae9ce6973d18b23693c1f322a16a
+  Type: ns=1;RoleType
